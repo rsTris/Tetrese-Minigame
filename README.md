@@ -2,6 +2,8 @@
 
 **Tetrese** is a Java (Swing) Tetris implementation inspired by `@l3nna`'s console C++ Tetris (`tetris.cpp`), enhanced with a custom heuristic-based move suggestion system (`SolverTree`) and visual assets.
 
+This project is a CMSC 122 Data Structures & Algorithm Project Requirement.
+
 ---
 
 ## Features
